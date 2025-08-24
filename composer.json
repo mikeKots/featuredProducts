@@ -1,0 +1,17 @@
+{
+  "name": "mykhailo/module-featured-products-hyva",
+  "description": "Featured products module with Hyv\u00e4 frontend and Varnish-friendly cache (ESI-ready tags)",
+  "type": "magento2-module",
+  "license": "proprietary",
+  "autoload": {
+    "files": [
+      "registration.php"
+    ],
+    "psr-4": {
+      "Mykhailo\\FeaturedProductsHyva\\": ""
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  }
+}

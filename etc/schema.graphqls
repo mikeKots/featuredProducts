@@ -1,0 +1,16 @@
+type FeaturedProduct {
+  entity_id: Int!
+  product_id: Int!
+  position: Int!
+  is_active: Boolean!
+  name: String
+  sku: String
+  url: String
+  image: String
+  price: String
+}
+
+type Query {
+  featuredProducts: [FeaturedProduct] @resolver(class: "Mykhailo\\FeaturedProductsHyva\\Model\\Resolver\\FeaturedProductsResolver")
+}
+

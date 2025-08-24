@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<cache xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:noNamespaceSchemaLocation="urn:magento:framework-cache:etc/cache.xsd">
+    <type name="mykhailo_featured" instance="Magento\Framework\Cache\Frontend\Adapter\PhpArray" />
+</cache>
+

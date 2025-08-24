@@ -1,0 +1,39 @@
+<?xml version="1.0"?>
+<form xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd"
+      name="featured_products_form">
+    <dataSource name="featured_products_form_data_source">
+        <argument name="dataProvider" xsi:type="configurableObject">
+            <argument name="class" xsi:type="string">Mykhailo\FeaturedProductsHyva\Model\Ui\DataProvider</argument>
+            <argument name="name" xsi:type="string">featured_products_form_data_source</argument>
+            <argument name="primaryFieldName" xsi:type="string">entity_id</argument>
+            <argument name="requestFieldName" xsi:type="string">id</argument>
+        </argument>
+        <argument name="data" xsi:type="array">
+            <item name="config" xsi:type="array">
+                <item name="submit_url" xsi:type="url" path="*/*/save"/>
+            </item>
+        </argument>
+    </dataSource>
+
+    <fieldset name="general">
+        <field name="entity_id" formElement="hidden">
+            <settings><dataType>number</dataType><label>ID</label><dataScope>entity_id</dataScope></settings>
+        </field>
+        <field name="product_id" formElement="input">
+            <settings><dataType>number</dataType><label translate="true">Product ID</label><dataScope>product_id</dataScope><validation><rule name="required-entry" xsi:type="boolean">true</rule></validation></settings>
+        </field>
+        <field name="position" formElement="input">
+            <settings><dataType>number</dataType><label translate="true">Position</label><dataScope>position</dataScope></settings>
+        </field>
+        <field name="is_active" formElement="select">
+            <settings><dataType>boolean</dataType><label translate="true">Is Active</label><dataScope>is_active</dataScope>
+                <options>
+                    <option name="1" xsi:type="array"><item name="value" xsi:type="number">1</item><item name="label" xsi:type="string" translate="true">Yes</item></option>
+                    <option name="0" xsi:type="array"><item name="value" xsi:type="number">0</item><item name="label" xsi:type="string" translate="true">No</item></option>
+                </options>
+            </settings>
+        </field>
+    </fieldset>
+</form>
+

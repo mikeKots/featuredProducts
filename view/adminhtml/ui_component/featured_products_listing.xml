@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<listing xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Ui:etc/ui_configuration.xsd"
+         name="featured_products_listing">
+    <argument name="data" xsi:type="array">
+        <item name="js_config" xsi:type="array">
+            <item name="provider" xsi:type="string">featured_products_listing.featured_products_listing_data_source</item>
+        </item>
+    </argument>
+
+    <dataSource name="featured_products_listing_data_source">
+        <argument name="dataProvider" xsi:type="configurableObject">
+            <argument name="class" xsi:type="string">Mykhailo\FeaturedProductsHyva\Model\Ui\DataProvider</argument>
+            <argument name="name" xsi:type="string">featured_products_listing_data_source</argument>
+            <argument name="primaryFieldName" xsi:type="string">entity_id</argument>
+            <argument name="requestFieldName" xsi:type="string">id</argument>
+        </argument>
+    </dataSource>
+
+    <columns name="featured_products_columns">
+        <column name="entity_id">
+            <settings><label translate="true">ID</label></settings>
+        </column>
+        <column name="product_id">
+            <settings><label translate="true">Product ID</label></settings>
+        </column>
+        <column name="position">
+            <settings><label translate="true">Position</label></settings>
+        </column>
+        <column name="is_active">
+            <settings><label translate="true">Active</label></settings>
+        </column>
+        <actionsColumn name="actions">
+            <settings><indexField>entity_id</indexField></settings>
+            <actions>
+                <action name="edit">
+                    <settings><label translate="true">Edit</label><url path="*/*/edit"><param name="id">entity_id</param></url></settings>
+                </action>
+                <action name="delete">
+                    <settings><label translate="true">Delete</label><confirm><message translate="true">Are you sure?</message></confirm><url path="*/*/delete"><param name="id">entity_id</param></url></settings>
+                </action>
+            </actions>
+        </actionsColumn>
+    </columns>
+</listing>
+

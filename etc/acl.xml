@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<acl xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="urn:magento:framework:Acl/etc/acl.xsd">
+    <resources>
+        <resource id="Magento_Backend::admin">
+            <resource id="Mykhailo_FeaturedProductsHyva::featured" title="Featured Products (Hyva)" sortOrder="90">
+                <resource id="Mykhailo_FeaturedProductsHyva::manage" title="Manage Featured Products"/>
+            </resource>
+        </resource>
+    </resources>
+</acl>
+

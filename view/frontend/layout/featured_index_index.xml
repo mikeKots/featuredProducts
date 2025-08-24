@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      layout="1column"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <head>
+        <!-- Hyvä typically includes Alpine & Tailwind in theme, but ensure Alpine is available -->
+        <link src="Mykhailo_FeaturedProductsHyva::css/featured.css"/>
+    </head>
+    <body>
+        <referenceContainer name="content">
+            <block class="Mykhailo\FeaturedProductsHyva\Block\Featured"
+                   name="mykhailo.featured.hyva"
+                   template="Mykhailo_FeaturedProductsHyva::featured.phtml" cacheable="true"/>
+        </referenceContainer>
+    </body>
+</page>
+

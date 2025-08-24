@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Backend:etc/menu.xsd">
+    <menu>
+        <add id="Mykhailo_FeaturedProductsHyva::featured"
+             title="Featured Products (Hyva)"
+             module="Mykhailo_FeaturedProductsHyva"
+             parent="Magento_Catalog::catalog"
+             sortOrder="50"
+             resource="Mykhailo_FeaturedProductsHyva::manage"
+             action="featured/featured/index"/>
+    </menu>
+</config>
+
